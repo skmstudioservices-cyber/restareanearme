@@ -13,13 +13,13 @@
     "qa": "node qa.mjs"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.3.4",
-    "astro": "^7.4.5",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.12",
     "leaflet": "^1.9.4",
-    "tailwindcss": "^4.3.4"
+    "tailwindcss": "^4.3.5"
   },
   "overrides": {
-    "vite": "^8.3.5"
+    "vite": "^8.3.8"
   },
   "devDependencies": {
     "node": "^22.23.4"
